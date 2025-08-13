@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1 class="title">Responsive Image Gallery</h1>
+
+  <!-- Category Filter -->
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animals')">Animals</button>
+  </div>
+
+  <!-- Image Grid -->
+<div class="gallery">
+  <img src="images/nature1.jpg" class="gallery-item nature" alt="Nature 1" onclick="openLightbox(this)">
+  <img src="images/city1.jpg" class="gallery-item city" alt="City 1" onclick="openLightbox(this)">
+  <img src="images/animals1.jpg" class="gallery-item animals" alt="Animals 1" onclick="openLightbox(this)">
+  <img src="images/nature2.jpg" class="gallery-item nature" alt="Nature 2" onclick="openLightbox(this)">
+  <img src="images/city2.jpg" class="gallery-item city" alt="City 2" onclick="openLightbox(this)">
+  <img src="images/animals2.jpg" class="gallery-item animals" alt="Animals 2" onclick="openLightbox(this)">
+</div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-img" id="lightbox-img">
+    <div class="nav-btns">
+      <button onclick="prevImage()">⟨</button>
+      <button onclick="nextImage()">⟩</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
